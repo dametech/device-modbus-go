@@ -56,3 +56,6 @@ Users can refer to [the document](https://docs.edgexfoundry.org/2.0/examples/Ch-
 [Apache-2.0](LICENSE)
 
 [Docker Compose Builder]: https://github.com/edgexfoundry/edgex-compose/tree/main/compose-builder
+
+## DAME
+make all-dame TAG=v4.0.1

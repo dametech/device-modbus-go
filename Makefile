@@ -77,3 +77,16 @@ docker-nats:
 
 vendor:
 	CGO_ENABLED=0 go mod vendor
+
+
+IMAGE_NAME = ghcr.io/dametech/device-modbus-go
+TAG ?= latest
+IMAGE = $(IMAGE_NAME):$(TAG)
+
+build-dame:
+	docker build --platform linux/amd64,linux/arm64 -t $(IMAGE) .
+
+push-dame: build-dame
+	docker push $(IMAGE)
+
+all-dame: push-dame
